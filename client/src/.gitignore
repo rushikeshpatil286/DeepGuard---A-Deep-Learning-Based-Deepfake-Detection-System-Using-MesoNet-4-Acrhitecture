@@ -1,0 +1,17 @@
+# Python
+server/venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+
+# Flask
+server/uploads/
+
+# Node
+node_modules/
+client/node_modules/
+client/dist/
+
+# IDE
+.vscode/
